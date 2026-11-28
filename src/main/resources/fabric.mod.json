@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "velocityclient",
+  "version": "${version}",
+  "name": "VelocityClient",
+  "description": "A customizable client-side visual and quality-of-life interface for Minecraft 1.21.11.",
+  "authors": ["VelocityClient Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.velocityclient.VelocityClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
